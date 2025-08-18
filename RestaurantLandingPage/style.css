@@ -1,0 +1,143 @@
+/* GENERAL STYLES */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+header {
+  background-color: #649549;
+  color: white;
+  padding: 15px 0;
+}
+
+header .logo {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+header nav {
+  display: inline-block;
+  float: right;
+  margin-right: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  display: inline;
+  margin-left: 20px;
+}
+
+header nav ul li a {
+  color: #EAAB1B;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background-image: url('assets/streetfood.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 150px 20px;
+}
+
+.hero button {
+  background-color: #6CB840;
+  color: #EAAB1B;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* HOT DEALS */
+.hot-deals {
+  background-color: #C9ECB5;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hot-deals h2 {
+  color: #6CB840;
+}
+
+.hot-deals .deal {
+  margin: 20px 0;
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* MENU */
+.menu {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.menu-item {
+  width: 30%;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+  background-color: #FFD77C;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.contact input, .contact textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact button {
+  background-color: #6CB840;
+  color: #EAAB1B;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background-color: #C9ECB5;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}

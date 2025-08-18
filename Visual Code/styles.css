@@ -1,0 +1,114 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main heading */
+h1 {
+    color: darkred;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* Recipe boxes */
+.recipe {
+    background-color: #fff8e6; 
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #f0a500;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.recipe:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Subheadings */
+.recipe h2 {
+    color: #b22222;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Images */
+.recipe img {
+    display: block;
+    margin: 15px auto 20px;
+    border-radius: 12px;
+    width: 500px;
+    height: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+/* Image hover zoom */
+.recipe img:hover {
+    transform: scale(1.05);
+}
+
+/* Paragraph text */
+.recipe p {
+    margin-bottom: 12px;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* Links container */
+.recipe .links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 12px;
+}
+
+/* Links style */
+.recipe .links a {
+    text-decoration: none;
+    color: #1a4dab;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.recipe .links a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+/* Like button */
+.like-btn {
+    background-color: #f0a500;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.like-btn:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+.like-btn .count {
+    margin-left: 8px;
+    color: #fff;
+}
